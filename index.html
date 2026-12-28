@@ -14,13 +14,14 @@
 <link rel="icon" href="icono.png">
 <link rel="preload" href="f/n.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="m/six.glb" as="fetch" crossorigin>
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?2">
 </head>
 <body>
 <canvas id="escena" aria-hidden="true"></canvas>
 <main>
   <section id="portada" aria-label="Proteinator">
     <h1 class="palabra" aria-label="Proteinator"><span data-l>PROTEI</span><span data-l>NATOR</span></h1>
+    <img id="fijo" src="fijo.webp" alt="Proteinator six pack, llavero rojo con negro" fetchpriority="high">
     <div class="gira" data-gira></div>
     <div class="pie">
       <p>Tu scoop de proteína en el llavero, con tu nombre.</p>
@@ -42,6 +43,6 @@
   </section>
 </main>
 <noscript>Para ver el Proteinator en 3D, activa JavaScript.</noscript>
-<script type="module" src="app.js"></script>
+<script type="module" src="app.js?2"></script>
 </body>
 </html>

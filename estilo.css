@@ -39,7 +39,9 @@ fieldset{border:0;padding:0;min-width:0}
 .extras em{font-style:normal;font-size:14px;opacity:.86;margin-left:auto}.extras b{font-weight:500;min-width:40px;text-align:right}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 :focus-visible{outline:3px solid var(--tinta);outline-offset:3px}.extras input:focus-visible+i{outline:3px solid var(--tinta);outline-offset:3px}.nombre input:focus-visible{outline:0}.nombre:focus-within{border-bottom-width:4px;padding-bottom:0}
-.sin3d #escena{background:url(fijo.webp) center 56%/auto 52% no-repeat}
+#fijo{position:absolute;z-index:2;left:50%;top:27.5%;height:52%;width:auto;transform:translateX(-50%);opacity:0;animation:sale .35s 1.1s forwards;pointer-events:none}
+@keyframes sale{to{opacity:1}}
+.listo #fijo{animation:none;opacity:0}.listo.tarde #fijo{opacity:0;transition:opacity .35s}
 @media (max-height:700px){.nombre input{height:44px;font-size:38px}.colores{height:54px}.extras label{height:40px}.boton{height:54px;font-size:26px}.pie p{font-size:28px}}
 @media (max-width:374px){
  #colores button{width:40px;padding:7px 5px}#colores button::before{width:30px;height:30px}
