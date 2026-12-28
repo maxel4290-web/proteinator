@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Proteinator: tu scoop en el llavero, con tu nombre</title>
+<meta name="description" content="Llavero para llevar tu scoop de proteína. Escoge el color, escribe tu nombre y pídelo por WhatsApp.">
+<meta property="og:title" content="Proteinator">
+<meta property="og:description" content="Tu scoop de proteína en el llavero, con tu nombre.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="share.jpg">
+<meta name="theme-color" content="#d81f1a">
+<link rel="icon" href="icono.png">
+<link rel="preload" href="f/n.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="m/six.glb" as="fetch" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<canvas id="escena" aria-hidden="true"></canvas>
+<main>
+  <section id="portada" aria-label="Proteinator">
+    <h1 class="palabra" aria-label="Proteinator"><span data-l>PROTEI</span><span data-l>NATOR</span></h1>
+    <div class="gira" data-gira></div>
+    <div class="pie">
+      <p>Tu scoop de proteína en el llavero, con tu nombre.</p>
+      <a class="boton" href="#sixpack" id="bajar">Ponle tu nombre</a>
+    </div>
+  </section>
+  <section id="sixpack" aria-label="Six pack">
+    <h2 class="palabra" aria-label="Six pack"><span data-l>SIX PACK</span></h2>
+    <div class="gira" data-gira role="img" aria-label="Proteinator six pack en 3D. Arrastra para girarlo."></div>
+    <form class="panel" id="pedido" autocomplete="off">
+      <label class="nombre"><span>Tu nombre</span><input id="nombre" type="text" maxlength="10" placeholder="AXEL" autocapitalize="characters" spellcheck="false" enterkeyhint="done"></label>
+      <fieldset class="colores"><legend>Color <b id="colorn">Rojo</b></legend><div id="colores"></div></fieldset>
+      <fieldset class="extras"><legend class="oculto">Extras</legend>
+        <label><input type="checkbox" id="x1"><i></i><span>Creatina y pastillas</span><em>Próximamente</em><b>+$25</b></label>
+        <label><input type="checkbox" id="x2"><i></i><span>Otra porción</span><em>Próximamente</em><b>+$25</b></label>
+      </fieldset>
+      <a class="boton" id="pedir" target="_blank" rel="noopener"><span id="pedirt">Lo quiero</span><b id="precio">$150</b></a>
+    </form>
+  </section>
+</main>
+<noscript>Para ver el Proteinator en 3D, activa JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
