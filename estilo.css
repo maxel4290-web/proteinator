@@ -43,7 +43,7 @@ fieldset{border:0;padding:0;min-width:0}
 @media (max-height:700px){.nombre input{height:44px;font-size:38px}.colores{height:54px}.extras label{height:40px}.boton{height:54px;font-size:26px}.pie p{font-size:28px}}
 @media (max-width:374px){
  #colores button{width:40px;padding:7px 5px}#colores button::before{width:30px;height:30px}
- .extras label{display:grid;grid-template-columns:24px 1fr auto;grid-template-rows:17px 15px;align-content:center;column-gap:11px;height:46px;font-size:15px;line-height:1}
+ .extras label{display:grid;grid-template-columns:24px 1fr auto;grid-template-rows:17px 15px;align-content:center;gap:1px 11px;height:46px;font-size:15px;line-height:1}
  .extras i{grid-row:1/3;align-self:center}.extras span{grid-column:2;grid-row:1}.extras em{grid-column:2;grid-row:2;margin:0;font-size:13px}.extras b{grid-column:3;grid-row:1/3;align-self:center}
  .boton{font-size:23px}#pedir{padding:0 14px 2px}
 }
