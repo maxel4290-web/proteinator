@@ -41,7 +41,7 @@ fieldset{border:0;padding:0;min-width:0}
 #rayos{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 #modelos{z-index:3;display:flex;flex-direction:column;background:var(--fondo)}
 #modelos .palabra{position:static;flex:none;padding:calc(env(safe-area-inset-top) + 16px) 10px 12px}
-#muro{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr)}
+#muro{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr) auto}#muro #bcrea{height:66px}
 #muro button{position:relative;border:0;padding:0;cursor:pointer;overflow:hidden;background:var(--f);color:var(--t);text-align:left;min-width:0}
 #muro button::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 42%,var(--l),transparent)}
 #muro img{position:absolute;left:6%;width:88%;top:5%;height:71%;object-fit:contain;transition:transform .35s cubic-bezier(.2,1.5,.4,1)}
@@ -53,6 +53,10 @@ fieldset{border:0;padding:0;min-width:0}
 .paso a,.paso>button{color:inherit;font:inherit;background:none;border:0;padding:12px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;cursor:pointer}
 .paso span{display:flex;margin-right:-10px}.paso span button{width:46px;height:44px;border:0;background:none;color:inherit;cursor:pointer;padding:9px 10px}
 .paso svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:square}
+#muro #bcrea{grid-column:1/-1;background:#141414;color:#fff;display:flex;align-items:center;gap:8px;padding:0 12px 0 10px;font:500 13px/1.2 Texto,system-ui,sans-serif}
+#muro #bcrea::before{content:none}#muro #bcrea span{position:static;flex:1;line-height:1.2}#muro #bcrea b{font-size:26px;margin-bottom:3px}#muro #bcrea img{position:static;width:38px;height:38px}
+#ops{display:flex;gap:4px;align-items:center;height:50px}#ops button{width:46px;height:46px;border:0;border-bottom:3px solid transparent;background:none;padding:4px 4px 3px;cursor:pointer}#ops button[aria-pressed=true]{border-color:currentColor;color:var(--tinta)}#ops img{width:100%;height:100%;display:block}#ops p{font-size:15px;line-height:1.2}
+#aprox{font-size:15px}
 #l0{display:flex;gap:14px;align-items:center;height:46px;border-top:1px solid color-mix(in srgb,var(--tinta) 38%,transparent);font-size:15px}
 #l0 a{color:inherit;padding:12px 0;text-underline-offset:4px}
 [hidden]{display:none!important}
@@ -76,7 +80,7 @@ fieldset{border:0;padding:0;min-width:0}
  .palabra{top:3svh}
  .pie{right:auto;width:360px;bottom:7svh}.pie p{font-size:42px}
  #ficha .palabra{right:auto;width:62vw;left:0}
- #muro{grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(2,1fr)}#muro b{font-size:26px}#muro button:hover img{transform:translateY(-3%) scale(1.03)}
+ #muro{grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(2,1fr) auto}#muro b{font-size:26px}#muro button:hover img{transform:translateY(-3%) scale(1.03)}
  .panel{left:auto;width:min(420px,34vw);bottom:auto;top:50%;transform:translateY(-50%)}
  .boton:hover{transform:translateY(-2px)}
 }

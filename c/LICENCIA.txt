@@ -1,0 +1,2 @@
+Dibujos: Fluent Emoji, Copyright (c) Microsoft Corporation, licencia MIT. https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE
+Palabras: emojibase-data, Copyright (c) Miles Johnson, licencia MIT.
